@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>ZenChain Lucky Wheel</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="wheel-card">
+
+<h2>🎡 Lucky Wheel</h2>
+
+<div class="pointer"></div>
+
+<canvas id="wheel" width="360" height="360"></canvas>
+
+<button onclick="spin()">SPIN</button>
+
+<div id="result"></div>
+
+</div>
+
+<div class="dashboard">
+
+<h2>Player Dashboard</h2>
+
+<button onclick="connectWallet()">Connect Wallet</button>
+
+<div>Wallet: <span id="wallet">-</span></div>
+
+<div>Balance: <span id="balance">0</span></div>
+
+<div>Total Spins: <span id="spins">0</span></div>
+
+<div>Total Reward: <span id="reward">0</span></div>
+
+</div>
+
+</div>
+
+<script src="contract.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
